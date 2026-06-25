@@ -1,0 +1,6 @@
+{
+  "name": "Smart Notes AI",
+  "description": "An AI student companion to summarize notes, perform OCR, and generate personalized interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
